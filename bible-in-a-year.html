@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bible in a Year | Occupy Church Ministries</title>
+
+<style>
+:root {
+  --gold: #c69b45;
+  --purple: #70469a;
+  --dark: #292929;
+  --cream: #f7f4ed;
+  --white: #fff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--dark);
+  line-height: 1.7;
+  background: var(--white);
+}
+
+header {
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.brand {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.brand span {
+  display: block;
+  color: #777;
+  font-size: 11px;
+  font-weight: normal;
+}
+
+header a {
+  text-decoration: none;
+  color: var(--purple);
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.hero {
+  background: linear-gradient(120deg, #292929, #49365d);
+  color: white;
+  text-align: center;
+  padding: 75px 7%;
+}
+
+.hero .eyebrow {
+  color: #e5c477;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  margin: 12px 0;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  color: #eee;
+}
+
+.intro {
+  text-align: center;
+  padding: 50px 7% 30px;
+}
+
+.intro h2 {
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.intro p {
+  color: #666;
+  max-width: 700px;
+  margin: auto;
+}
+
+.month-navigation {
+  padding: 20px 7% 40px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.month-navigation a {
+  text-decoration: none;
+  padding: 9px 16px;
+  border: 1px solid var(--gold);
+  border-radius: 5px;
+  color: var(--dark);
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.month-navigation a:hover {
+  background: var(--gold);
+  color: white;
+}
+
+.months {
+  background: var(--cream);
+  padding: 35px 7% 70px;
+}
+
+.month {
+  background: white;
+  padding: 28px;
+  margin: 0 auto 20px;
+  max-width: 950px;
+  border-radius: 8px;
+  border-left: 5px solid var(--gold);
+  scroll-margin-top: 20px;
+}
+
+.month h2 {
+  color: var(--purple);
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.month p {
+  color: #666;
+  font-size: 14px;
+}
+
+.status {
+  display: inline-block;
+  background: #f1edf5;
+  color: var(--purple);
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.reading-format {
+  margin-top: 22px;
+  padding: 18px;
+  background: #faf9f6;
+  border-radius: 5px;
+}
+
+.reading-format h3 {
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.reading-format ul {
+  padding-left: 20px;
+  color: #666;
+  font-size: 14px;
+}
+
+.notice {
+  max-width: 950px;
+  margin: 35px auto 0;
+  text-align: center;
+  padding: 22px;
+  background: white;
+  border-radius: 8px;
+}
+
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 30px 7%;
+  font-size: 13px;
+}
+
+footer p {
+  color: #ccc;
+}
+
+footer strong {
+  color: #e5c477;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+  }
+
+  .month {
+    padding: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+    OCCUPY CHURCH MINISTRIES
+    <span>We love God, we love people.</span>
+  </div>
+  <a href="index.html">← Back to Home</a>
+</header>
+
+<section class="hero">
+  <p class="eyebrow">Daily Scripture Reading</p>
+  <h1>Bible in a Year Plan</h1>
+  <p>Journey through the entire Bible, from Genesis to Revelation, growing daily in the knowledge of God's Word.</p>
+</section>
+
+<section class="intro">
+  <h2>Read the Bible in One Year</h2>
+  <p>
+    Join the Occupy Church Ministries Bible in a Year journey.
+    Follow the monthly reading schedules and remain consistent
+    in studying the Word of God from January through December.
+  </p>
+</section>
+
+<nav class="month-navigation" aria-label="Select a month">
+  <a href="#january">January</a>
+  <a href="#february">February</a>
+  <a href="#march">March</a>
+  <a href="#april">April</a>
+  <a href="#may">May</a>
+  <a href="#june">June</a>
+  <a href="#july">July</a>
+  <a href="#august">August</a>
+  <a href="#september">September</a>
+  <a href="#october">October</a>
+  <a href="#november">November</a>
+  <a href="#december">December</a>
+</nav>
+
+<main class="months">
+
+  <section class="month" id="january">
+    <h2>January</h2>
+    <p>Begin the year's journey through the Scriptures.</p>
+    <span class="status">Reading schedule awaiting publication</span>
+  </section>
+
+  <section class="month" id="february">
+    <h2>February</h2>
+    <p>Continue your daily journey in God's Word.</p>
+    <span class="status">Reading schedule awaiting publication</span>
+  </section>
+
+  <section class="month" id="march">
+    <h2>March</h2>
+    <p>Remain committed to reading and studying Scripture.</p>
+    <span class="status">Reading schedule awaiting publication</span>
+  </section>
+
+  <section class="month" id="april">
+    <h2>April</h2>
+    <p>Follow the official monthly reading schedule.</p>
+    <span class="status">Complete schedule to be added</span>
+  </section>
+
+  <section class="month" id="may">
+    <h2>May</h2>
+    <p>Continue growing through the daily readings.</p>
+    <span class="status">Reading schedule awaiting publication</span>
+  </section>
+
+  <section class="month" id="june">
+    <h2>June</h2>
+    <p>Stay consistent in your walk through the Bible.</p>
+    <span class="status">Reading schedule awaiting publication</span>
+  </section>
+
+  <section class="month" id="july">
+    <h2>July</h2>
+    <p>Keep building your understanding of God's Word.</p>
+    <span class="status">Reading schedule awaiting publication</span>
+  </section>
+
+  <section class="month" id="august">
+    <h2>August</h2>
+    <p>Continue the journey from Genesis towards Revelation.</p>
+    <span class="status">Reading schedule awaiting publication</span>
+  </section>
+
+  <section class="month" id="september">
+    <h2>September</h2>
+    <p>Remain faithful to your daily Scripture reading.</p>
+    <span class="status">Reading schedule awaiting publication</span>
+  </section>
+
+  <section class="month" id="october">
+    <h2>October</h2>
+    <p>Keep growing in the knowledge of God's Word.</p>
+    <span class="status">Reading schedule awaiting publication</span>
+  </section>
+
+  <section class="month" id="november">
+    <h2>November</h2>
+    <p>Continue your journey through the Scriptures.</p>
+    <span class="status">Reading schedule awaiting publication</span>
+  </section>
+
+  <section class="month" id="december">
+    <h2>December</h2>
+    <p>Complete the annual Bible reading journey through Revelation.</p>
+    <span class="status">Reading schedule awaiting publication</span>
+  </section>
+
+  <div class="notice">
+    <h3>Stay Connected to God's Word</h3>
+    <p>New reading schedules will be published here as they become available.</p>
+  </div>
+
+</main>
+
+<footer>
+  <strong>OCCUPY CHURCH MINISTRIES</strong>
+  <p>We love God, we love people.</p>
+  <p>Luke 19:13 — Occupy till I come.</p>
+  <p>© 2027 Occupy Church Ministries</p>
+</footer>
+
+</body>
+</html>

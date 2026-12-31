@@ -1,0 +1,403 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="365 daily Be Encouraged Today publications for 2027 by Occupy Church Ministries.">
+<title>Be Encouraged Today | OCM 2027</title>
+
+<style>
+:root {
+  --gold: #c69b45;
+  --purple: #70469a;
+  --blue: #2949bd;
+  --dark: #292929;
+  --cream: #f7f4ed;
+  --white: #ffffff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--dark);
+  line-height: 1.7;
+  background: var(--cream);
+}
+
+header {
+  background: white;
+  padding: 17px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.brand { font-weight: bold; font-size: 15px; }
+.brand span {
+  display: block;
+  color: #777;
+  font-size: 11px;
+  font-weight: normal;
+}
+
+header a {
+  color: var(--purple);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.hero {
+  background: linear-gradient(120deg, #1746a2, #6c9bdc);
+  color: white;
+  text-align: center;
+  padding: 75px 7%;
+}
+
+.hero small {
+  color: #f6dfaa;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(29px, 5vw, 46px);
+  line-height: 1.2;
+  max-width: 850px;
+  margin: 17px auto;
+}
+
+.hero p { color: #f2f5ff; max-width: 650px; margin: auto; }
+
+.intro {
+  text-align: center;
+  padding: 45px 7%;
+  background: white;
+}
+
+.intro h2 { font-size: 26px; margin-bottom: 10px; }
+.intro p { color: #666; max-width: 700px; margin: auto; }
+
+.year-label {
+  display: inline-block;
+  background: #edf2fc;
+  color: var(--blue);
+  font-weight: bold;
+  padding: 6px 16px;
+  border-radius: 20px;
+  margin-top: 18px;
+}
+
+.month-navigation {
+  background: white;
+  padding: 20px 7% 35px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 9px;
+}
+
+.month-navigation a {
+  text-decoration: none;
+  color: var(--dark);
+  border: 1px solid var(--gold);
+  padding: 8px 13px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.month-navigation a:hover {
+  background: var(--gold);
+  color: white;
+}
+
+main { padding: 40px 7% 70px; }
+
+.month-section {
+  max-width: 1000px;
+  margin: 0 auto 30px;
+  scroll-margin-top: 20px;
+}
+
+.month-heading {
+  padding: 17px 22px;
+  background: #244a91;
+  color: white;
+  border-radius: 7px 7px 0 0;
+}
+
+.month-heading h2 { font-size: 23px; }
+.month-heading p { color: #e1e9f8; font-size: 13px; }
+
+.day-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+  background: white;
+  padding: 18px;
+  border-radius: 0 0 7px 7px;
+}
+
+.day-card {
+  background: #f8faff;
+  border-left: 4px solid var(--gold);
+  border-radius: 5px;
+  padding: 17px;
+}
+
+.day-card h3 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.day-card p { color: #777; font-size: 13px; }
+
+.status {
+  display: inline-block;
+  margin-top: 10px;
+  color: #765c2b;
+  background: #f4ead5;
+  padding: 4px 9px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.published { border-left-color: #38865b; }
+
+.published .status {
+  background: #e5f3e9;
+  color: #24683d;
+}
+
+.publication-content {
+  margin-top: 14px;
+  border-top: 1px solid #e5e5e5;
+  padding-top: 12px;
+}
+
+.publication-content h4 {
+  color: var(--blue);
+  margin: 12px 0 5px;
+  font-size: 14px;
+}
+
+.publication-content p {
+  color: #333;
+  font-size: 14px;
+  margin-bottom: 10px;
+  white-space: pre-line;
+}
+
+.publication-content img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 12px;
+  border-radius: 5px;
+}
+
+.author {
+  font-weight: bold;
+  color: #333;
+  margin-top: 12px;
+}
+
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 30px 7%;
+  font-size: 13px;
+}
+
+footer p { color: #ccc; }
+footer strong { color: #e5c477; }
+
+@media(max-width:650px) {
+  header { flex-direction: column; }
+  .day-list { grid-template-columns: 1fr; }
+  main { padding-left: 5%; padding-right: 5%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+    OCCUPY CHURCH MINISTRIES
+    <span>We love God, we love people.</span>
+  </div>
+  <a href="index.html">← Back to Home</a>
+</header>
+
+<section class="hero">
+  <small>OCM Daily Publication</small>
+  <h1>Be Encouraged Today</h1>
+  <p>Daily words of encouragement grounded in God's Word, inspiring faith, hope and confidence in Christ.</p>
+</section>
+
+<section class="intro">
+  <h2>A Word of Encouragement Every Day</h2>
+  <p>
+    Receive daily encouragement from Occupy Church Ministries.
+    Each publication will feature a message of encouragement
+    supported by Scripture.
+  </p>
+  <div class="year-label">2027 Annual Publication Calendar</div>
+</section>
+
+<nav class="month-navigation" id="monthNavigation" aria-label="Select a month">
+</nav>
+
+<main id="calendar"></main>
+
+<footer>
+  <strong>OCCUPY CHURCH MINISTRIES</strong>
+  <p>We love God, we love people.</p>
+  <p>Luke 19:13 — Occupy till I come.</p>
+  <p>© 2027 Occupy Church Ministries</p>
+</footer>
+
+<script>
+/*
+  2027 DAILY PUBLICATIONS
+
+  To publish a daily encouragement, add its details
+  inside the publications object below.
+
+  Example structure:
+
+  "2027-01-01": {
+    message: "Your encouragement message here.",
+    scripture: "Psalm 118:6",
+    bibleText: "\"The Lord is on my side.\"",
+    author: "Rev. Dr. Mathias Echioda",
+    graphic: ""
+  }
+
+  Leave graphic empty when there is no graphic.
+  A graphic can be added later using its image file path.
+*/
+
+const publications = {
+  // Daily OCM encouragement messages will be added here.
+};
+
+const months = [
+  "January", "February", "March", "April",
+  "May", "June", "July", "August",
+  "September", "October", "November", "December"
+];
+
+const calendar = document.getElementById("calendar");
+const navigation = document.getElementById("monthNavigation");
+
+function formatDate(date) {
+  return date.toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC"
+  });
+}
+
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#039;"
+  })[char]);
+}
+
+months.forEach((month, monthIndex) => {
+  const monthId = month.toLowerCase();
+  const daysInMonth = new Date(Date.UTC(2027, monthIndex + 1, 0)).getUTCDate();
+
+  const link = document.createElement("a");
+  link.href = "#" + monthId;
+  link.textContent = month;
+  navigation.appendChild(link);
+
+  const section = document.createElement("section");
+  section.className = "month-section";
+  section.id = monthId;
+
+  const heading = document.createElement("div");
+  heading.className = "month-heading";
+  heading.innerHTML = `
+    <h2>${month} 2027</h2>
+    <p>${daysInMonth} daily publication slots</p>
+  `;
+
+  const dayList = document.createElement("div");
+  dayList.className = "day-list";
+
+  for (let day = 1; day <= daysInMonth; day++) {
+    const dateKey =
+      "2027-" +
+      String(monthIndex + 1).padStart(2, "0") +
+      "-" +
+      String(day).padStart(2, "0");
+
+    const post = publications[dateKey];
+    const card = document.createElement("article");
+
+    card.className = post ? "day-card published" : "day-card";
+
+    let content = "";
+
+    if (post) {
+      content = `
+        <div class="publication-content">
+          <h4>MESSAGE</h4>
+          <p>${escapeHTML(post.message)}</p>
+
+          <h4>SCRIPTURE</h4>
+          <p>${escapeHTML(post.scripture)}</p>
+
+          ${post.bibleText ? `
+            <h4>BIBLE QUOTATION</h4>
+            <p>${escapeHTML(post.bibleText)}</p>
+          ` : ""}
+
+          ${post.graphic ? `
+            <img src="${escapeHTML(post.graphic)}"
+                 alt="Be Encouraged Today graphic for ${formatDate(new Date(dateKey + "T00:00:00Z"))}">
+          ` : ""}
+
+          <p class="author">© ${escapeHTML(post.author || "Rev. Dr. Mathias Echioda")}</p>
+        </div>
+      `;
+    }
+
+    card.innerHTML = `
+      <h3>${formatDate(new Date(dateKey + "T00:00:00Z"))}</h3>
+      <p>Be Encouraged Today</p>
+      <span class="status">
+        ${post ? "Published" : "Publication coming soon"}
+      </span>
+      ${content}
+    `;
+
+    dayList.appendChild(card);
+  }
+
+  section.appendChild(heading);
+  section.appendChild(dayList);
+  calendar.appendChild(section);
+});
+</script>
+
+</body>
+</html>

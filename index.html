@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Occupy Church Ministries — We love God, we love people.">
+  <title>Occupy Church Ministries | We Love God, We Love People</title>
+
+  <style>
+    :root {
+      --gold: #c69b45;
+      --purple: #70469a;
+      --red: #b83d45;
+      --dark: #292929;
+      --cream: #f7f4ed;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--dark);
+      line-height: 1.7;
+      background: var(--white);
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    header {
+      background: var(--white);
+      padding: 16px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      border-bottom: 1px solid #eee;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 48px;
+      height: 48px;
+      border: 2px solid var(--gold);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--purple);
+      font-weight: bold;
+      font-size: 17px;
+    }
+
+    .brand h1 { font-size: 16px; line-height: 1.3; }
+    .brand p { font-size: 11px; color: #777; }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    nav a { font-size: 13px; font-weight: bold; }
+    nav a:hover { color: var(--purple); }
+
+    .hero {
+      background: linear-gradient(120deg, #292929, #49365d);
+      color: white;
+      text-align: center;
+      padding: 105px 8%;
+    }
+
+    .hero .eyebrow {
+      color: #e5c477;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .hero h2 {
+      font-size: clamp(34px, 6vw, 58px);
+      line-height: 1.15;
+      max-width: 850px;
+      margin: 20px auto;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 28px;
+      color: #eee;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--gold);
+      color: #201b12;
+      padding: 12px 23px;
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    section { padding: 75px 8%; }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .section-heading span {
+      color: var(--purple);
+      font-size: 12px;
+      letter-spacing: 2px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(26px, 4vw, 36px);
+      margin-top: 8px;
+    }
+
+    .section-heading p {
+      max-width: 650px;
+      margin: 10px auto 0;
+      color: #666;
+    }
+
+    .publications {
+      background: var(--cream);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      padding: 28px;
+      border-radius: 8px;
+      border-top: 4px solid var(--gold);
+      box-shadow: 0 5px 22px rgba(0,0,0,.05);
+    }
+
+    .card:nth-child(2) { border-color: var(--purple); }
+    .card:nth-child(3) { border-color: var(--red); }
+
+    .card small {
+      color: #777;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .card h3 { margin: 12px 0; font-size: 20px; }
+    .card p { color: #666; font-size: 14px; }
+
+    .card a {
+      display: inline-block;
+      margin-top: 20px;
+      color: var(--purple);
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .about-content {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .about-content p { color: #555; margin-bottom: 16px; }
+
+    .values {
+      background: var(--cream);
+    }
+
+    .value-card {
+      background: white;
+      padding: 25px;
+      text-align: center;
+      border-radius: 7px;
+    }
+
+    .value-card h3 {
+      color: var(--purple);
+      margin-bottom: 8px;
+    }
+
+    .founder {
+      background: #30263b;
+      color: white;
+      text-align: center;
+    }
+
+    .founder p {
+      max-width: 700px;
+      margin: 15px auto;
+      color: #eee;
+    }
+
+    .founder h2 { font-size: 30px; }
+
+    .services {
+      background: var(--cream);
+    }
+
+    .service-list {
+      max-width: 760px;
+      margin: auto;
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .service-row {
+      padding: 18px 24px;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .service-row:last-child { border-bottom: none; }
+    .service-row strong { color: var(--purple); }
+
+    .note {
+      text-align: center;
+      color: #666;
+      font-size: 13px;
+      margin-top: 16px;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p { margin: 10px 0; color: #555; }
+
+    footer {
+      background: var(--dark);
+      color: white;
+      padding: 35px 8%;
+      text-align: center;
+    }
+
+    footer p { font-size: 13px; color: #ccc; }
+    footer strong { color: #e5c477; }
+
+    @media (max-width: 800px) {
+      header { flex-direction: column; }
+      nav { justify-content: center; gap: 12px; }
+      .cards { grid-template-columns: 1fr; }
+      section { padding: 55px 6%; }
+      .service-row { flex-direction: column; gap: 3px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <a class="brand" href="#home">
+    <div class="brand-mark">OCM</div>
+    <div>
+      <h1>OCCUPY CHURCH MINISTRIES</h1>
+      <p>We love God, we love people.</p>
+    </div>
+  </a>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#publications">Daily Posts</a>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <p class="eyebrow">Luke 19:13 · Occupy Till I Come</p>
+    <h2>Welcome to Occupy Church Ministries</h2>
+    <p>A church family committed to loving God, loving people, growing believers and reaching the world with the message of Jesus Christ.</p>
+    <a class="button" href="#about">Discover Our Ministry</a>
+  </section>
+
+  <section class="publications" id="publications">
+    <div class="section-heading">
+      <span>Grow Daily in God's Word</span>
+      <h2>Our Daily Publications</h2>
+      <p>Daily spiritual resources to strengthen your faith, deepen your understanding of God's Word and encourage your walk with Christ.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <small>Daily Bible Reading</small>
+        <h3>Bible in a Year Plan</h3>
+        <p>Journey through the Scriptures with a daily reading guide designed to help you build consistency in God's Word.</p>
+        <a href="bible-in-a-year.html">Explore Reading Plan →</a>
+      </article>
+
+      <article class="card">
+        <small>Spiritual Growth</small>
+        <h3>Principles of Engagement in Spiritual Warfare</h3>
+        <p>Discover biblical principles that equip believers to stand firm and engage in spiritual warfare.</p>
+        <a href="spiritual-warfare.html">Explore Teachings →</a>
+      </article>
+
+      <article class="card">
+        <small>Daily Encouragement</small>
+        <h3>Be Encouraged Today</h3>
+        <p>Receive uplifting biblical encouragement to strengthen your heart and inspire you through each day.</p>
+        <a href="be-encouraged.html">Read Encouragement →</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="section-heading">
+      <span>Who We Are</span>
+      <h2>About Occupy Church Ministries</h2>
+    </div>
+
+    <div class="about-content">
+      <p>Occupy Church Ministries is a Nigerian church network founded by Rev. Dr. Mathias Echioda, JP, AFP. The ministry held its first Sunday service on May 17, 1987, in Bida, Niger State.</p>
+      <p>We are committed to building a church family where people encounter God, experience genuine fellowship, grow in faith and discover their place in God's purpose.</p>
+
+      <h3>Our Vision</h3>
+      <p>That people of all nations will worship God and bring glory to His name. (Psalm 86:9; Matthew 28:19–20)</p>
+
+      <h3>Our Mission</h3>
+      <p>To bring people to Christ through a church family network and grow believers through worship, fellowship, discipleship, ministry and missions. (Matthew 22:37–40; Matthew 28:19–20)</p>
+    </div>
+  </section>
+
+  <section class="values">
+    <div class="section-heading">
+      <span>Our Commitment</span>
+      <h2>What We Focus On</h2>
+    </div>
+
+    <div class="cards">
+      <div class="value-card">
+        <h3>Inclusive Community</h3>
+        <p>Welcoming people into a loving church family.</p>
+      </div>
+      <div class="value-card">
+        <h3>Holistic Ministry</h3>
+        <p>Serving people and nurturing their growth in Christ.</p>
+      </div>
+      <div class="value-card">
+        <h3>Dynamic Worship</h3>
+        <p>Honouring God through heartfelt worship.</p>
+      </div>
+      <div class="value-card">
+        <h3>Mission-minded Outreach</h3>
+        <p>Sharing the Gospel and reaching communities.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="founder">
+    <p class="eyebrow">Our Founder</p>
+    <h2>Rev. Dr. Mathias Echioda, JP, AFP</h2>
+    <p>Occupy Church Ministries was founded with a vision to see people come to Christ, grow in Him and bring glory to His name.</p>
+  </section>
+
+  <section class="services" id="services">
+    <div class="section-heading">
+      <span>Worship With Us</span>
+      <h2>Our Service Schedule</h2>
+      <p>We would be delighted to welcome you to worship with us.</p>
+    </div>
+
+    <div class="service-list">
+      <div class="service-row">
+        <span>Tuesday — Bible Study</span>
+        <strong>5:00 PM</strong>
+      </div>
+      <div class="service-row">
+        <span>Thursday — Hour of Revival and Power</span>
+        <strong>5:00 PM</strong>
+      </div>
+      <div class="service-row">
+        <span>Sunday — Celebration Service</span>
+        <strong>8:00 AM</strong>
+      </div>
+      <div class="service-row">
+        <span>First Sunday — Anointing Service (Combined Service)</span>
+        <strong>9:00 AM</strong>
+      </div>
+    </div>
+    <p class="note">The first-Sunday Anointing Service replaces the regular Celebration Service for that Sunday.</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="section-heading">
+      <span>Connect With Us</span>
+      <h2>We Would Love to Hear From You</h2>
+    </div>
+
+    <p><strong>Location:</strong> OCM Church Auditorium, Power Assembly, Tudun-Fulani, Bosso, Minna, Niger State.</p>
+    <p><strong>Phone:</strong> +234 812 399 3999</p>
+    <p><strong>Email:</strong> occupyline@yahoo.com</p>
+    <p><strong>Instagram:</strong> @occupychurchmin_</p>
+    <p><strong>Facebook:</strong> Occupy Church Ministries | Minna</p>
+  </section>
+
+</main>
+
+<footer>
+  <p><strong>OCCUPY CHURCH MINISTRIES</strong></p>
+  <p>We love God, we love people.</p>
+  <p>Luke 19:13 — Occupy till I come.</p>
+  <p style="margin-top:15px;">© <span id="year"></span> Occupy Church Ministries. All rights reserved.</p>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

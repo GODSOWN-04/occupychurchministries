@@ -4,8 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Daily Principles of Engagement in Spiritual Warfare from Occupy Church Ministries.">
-<title>Principles of Engagement in Spiritual Warfare | OCM</title>
+<meta name="description" content="365 daily Principles of Engagement in Spiritual Warfare publications for 2027 by Occupy Church Ministries.">
+<title>Spiritual Warfare | OCM 2027</title>
 
 <style>
 :root {
@@ -19,10 +19,12 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
+html { scroll-behavior: smooth; }
+
 body {
   font-family: Arial, Helvetica, sans-serif;
   color: var(--dark);
-  line-height: 1.75;
+  line-height: 1.7;
   background: var(--cream);
 }
 
@@ -37,9 +39,19 @@ header {
 }
 
 .brand { font-weight: bold; font-size: 15px; }
-.brand span { display: block; color: #777; font-size: 11px; font-weight: normal; }
+.brand span {
+  display: block;
+  color: #777;
+  font-size: 11px;
+  font-weight: normal;
+}
 
-header a { color: var(--purple); text-decoration: none; font-weight: bold; font-size: 14px; }
+header a {
+  color: var(--purple);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
 
 .hero {
   background: linear-gradient(120deg, #10172b, #30263b);
@@ -73,87 +85,136 @@ header a { color: var(--purple); text-decoration: none; font-weight: bold; font-
 .intro h2 { font-size: 26px; margin-bottom: 10px; }
 .intro p { color: #666; max-width: 700px; margin: auto; }
 
-.content {
-  max-width: 900px;
-  margin: 45px auto;
-  padding: 0 20px;
+.year-label {
+  display: inline-block;
+  background: #f1edf5;
+  color: var(--purple);
+  font-weight: bold;
+  padding: 6px 16px;
+  border-radius: 20px;
+  margin-top: 18px;
 }
 
-.devotional {
+.month-navigation {
   background: white;
-  padding: 35px;
-  border-radius: 10px;
-  box-shadow: 0 5px 25px rgba(0,0,0,.05);
-  border-top: 5px solid var(--blue);
+  padding: 20px 7% 35px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 9px;
 }
 
-.series {
-  color: var(--blue);
+.month-navigation a {
+  text-decoration: none;
+  color: var(--dark);
+  border: 1px solid var(--gold);
+  padding: 8px 13px;
+  border-radius: 5px;
   font-size: 13px;
   font-weight: bold;
-  letter-spacing: 1px;
-  text-transform: uppercase;
 }
 
-.topic {
-  font-size: 25px;
-  line-height: 1.35;
-  margin: 18px 0;
+.month-navigation a:hover {
+  background: var(--gold);
+  color: white;
 }
 
-.scripture {
-  background: #f2f5fc;
-  border-left: 4px solid var(--blue);
-  padding: 18px;
-  margin-bottom: 27px;
-  font-style: italic;
+main {
+  padding: 40px 7% 70px;
 }
 
-.scripture strong { display: block; margin-top: 10px; color: var(--blue); }
-
-.devotional h3 {
-  color: var(--blue);
-  font-size: 18px;
-  margin: 25px 0 8px;
+.month-section {
+  max-width: 1000px;
+  margin: 0 auto 30px;
+  scroll-margin-top: 20px;
 }
 
-.devotional p { margin-bottom: 15px; text-align: left; }
-
-.prayer {
-  background: #f7f4ed;
-  padding: 20px;
-  border-radius: 7px;
-  margin-top: 15px;
+.month-heading {
+  padding: 17px 22px;
+  background: #30263b;
+  color: white;
+  border-radius: 7px 7px 0 0;
 }
 
-.meta {
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 28px;
-  padding-top: 18px;
-  border-top: 1px solid #eee;
-  color: #666;
+.month-heading h2 { font-size: 23px; }
+
+.month-heading p {
+  color: #ddd;
   font-size: 13px;
 }
 
-.archive {
-  max-width: 900px;
-  margin: 0 auto 55px;
-  padding: 0 20px;
-}
-
-.archive h2 { margin-bottom: 15px; }
-
-.archive-card {
+.day-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
   background: white;
-  border-radius: 8px;
-  padding: 22px;
-  border-left: 4px solid var(--gold);
+  padding: 18px;
+  border-radius: 0 0 7px 7px;
 }
 
-.archive-card p { color: #666; font-size: 14px; }
+.day-card {
+  background: #faf9f6;
+  border-left: 4px solid var(--gold);
+  border-radius: 5px;
+  padding: 17px;
+}
+
+.day-card h3 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.day-card p {
+  color: #777;
+  font-size: 13px;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 10px;
+  color: #765c2b;
+  background: #f4ead5;
+  padding: 4px 9px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.published {
+  border-left-color: #38865b;
+}
+
+.published .status {
+  background: #e5f3e9;
+  color: #24683d;
+}
+
+.publication-content {
+  margin-top: 14px;
+  border-top: 1px solid #e5e5e5;
+  padding-top: 12px;
+}
+
+.publication-content h4 {
+  color: var(--blue);
+  margin: 12px 0 5px;
+  font-size: 14px;
+}
+
+.publication-content p {
+  color: #333;
+  font-size: 14px;
+  margin-bottom: 10px;
+  white-space: pre-line;
+}
+
+.publication-content img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 12px;
+  border-radius: 5px;
+}
 
 footer {
   background: var(--dark);
@@ -166,10 +227,10 @@ footer {
 footer p { color: #ccc; }
 footer strong { color: #e5c477; }
 
-@media(max-width:600px) {
+@media(max-width:650px) {
   header { flex-direction: column; }
-  .devotional { padding: 22px; }
-  .topic { font-size: 21px; }
+  .day-list { grid-template-columns: 1fr; }
+  main { padding-left: 5%; padding-right: 5%; }
 }
 </style>
 </head>
@@ -191,92 +252,19 @@ footer strong { color: #e5c477; }
 </section>
 
 <section class="intro">
-  <h2>Daily Spiritual Growth</h2>
+  <h2>365 Days of Spiritual Growth</h2>
   <p>
-    Explore daily teachings from Occupy Church Ministries.
-    Each devotional presents a biblical principle, a Scripture
-    passage, practical reflection and a prayer.
+    Follow the daily spiritual warfare teachings of Occupy Church Ministries
+    throughout the year. Each publication will contain a topic, Scripture,
+    devotional reflection and prayer.
   </p>
+  <div class="year-label">2027 Annual Publication Calendar</div>
 </section>
 
-<main class="content">
+<nav class="month-navigation" id="monthNavigation" aria-label="Select a month">
+</nav>
 
-  <article class="devotional">
-
-    <div class="series">Principles of Engagement in Spiritual Warfare</div>
-
-    <h2 class="topic">Topic: When You Must Refuse to Bow</h2>
-
-    <div class="scripture">
-      “If it be so, our God whom we serve is able to deliver us from
-      the burning fiery furnace... But if not, be it known unto thee,
-      O king, that we will not serve thy gods...”
-
-      <strong>Daniel 3:17–18</strong>
-    </div>
-
-    <h3>DEVOTIONAL</h3>
-
-    <p>
-      There are moments when the cost of compromise is greater than
-      the cost of the fire. Shadrach, Meshach, and Abednego knew this
-      truth. Their refusal to bow wasn't rooted in arrogance, but in
-      allegiance – to the One true God. Even when all doors to safety
-      were shut, they didn't flinch.
-    </p>
-
-    <p>
-      Faith doesn't just believe God can deliver; it remains loyal
-      even if He doesn't (at least not in the way expected). Real
-      faith refuses to bow, not just before idols of gold but also
-      before fear, threats, and subtle pressures to conform. This is
-      not blind stubbornness; it's a clear-eyed resolve that God is
-      worthy, whether or not He delivers on our terms.
-    </p>
-
-    <p>
-      The story of the three Hebrew young men offers a profound
-      insight into covenantal loyalty. They weren't merely practising
-      religion; they were anchored in relationship. Their understanding
-      of God wasn't transactional (“if You save us, we'll worship You”),
-      but transformational (“we will worship You regardless”). This is
-      the kind of faith that challenges empires and glorifies God in
-      the furnace.
-    </p>
-
-    <p>
-      Where are you being tempted to bow? Is it to discouragement,
-      frustration, ungodly systems, unhealthy compromise, or pressure
-      from others? Draw a line. Make a fresh commitment that you will
-      stand with God – even if it leads into the fire. You might
-      discover that He walks with you in it.
-    </p>
-
-    <h3>PRAYER</h3>
-
-    <div class="prayer">
-      Lord, give me the boldness to stand when others bow. Help me
-      stay true to You when the furnace heats up. Teach me to trust
-      You – not just for rescue, but for companionship in the fire.
-      I choose to worship You alone. In Jesus' name, I've prayed!
-    </div>
-
-    <div class="meta">
-      <span>© Mathias Echioda</span>
-      <span>22 March 2026</span>
-    </div>
-
-  </article>
-
-</main>
-
-<section class="archive">
-  <h2>Devotional Archive</h2>
-  <div class="archive-card">
-    <strong>March 2026</strong>
-    <p>22 March 2026 — When You Must Refuse to Bow</p>
-  </div>
-</section>
+<main id="calendar"></main>
 
 <footer>
   <strong>OCCUPY CHURCH MINISTRIES</strong>
@@ -284,6 +272,145 @@ footer strong { color: #e5c477; }
   <p>Luke 19:13 — Occupy till I come.</p>
   <p>© 2027 Occupy Church Ministries</p>
 </footer>
+
+<script>
+/*
+  2027 DAILY PUBLICATIONS
+
+  To publish a devotional, add its details inside the
+  publications object below, using the date as the key.
+
+  Example:
+  "2027-01-01": {
+    topic: "Your devotional topic",
+    scripture: "Your Bible passage",
+    bibleText: "Your Bible quotation",
+    devotional: "Your complete devotional text",
+    prayer: "Your prayer",
+    author: "Mathias Echioda",
+    graphic: ""
+  }
+
+  Leave graphic empty when there is no graphic.
+  A graphic can be added later using its image file path.
+*/
+
+const publications = {
+  // Daily OCM publications will be added here.
+};
+
+const months = [
+  "January", "February", "March", "April",
+  "May", "June", "July", "August",
+  "September", "October", "November", "December"
+];
+
+const calendar = document.getElementById("calendar");
+const navigation = document.getElementById("monthNavigation");
+
+function formatDate(date) {
+  return date.toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC"
+  });
+}
+
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#039;"
+  })[char]);
+}
+
+months.forEach((month, monthIndex) => {
+  const monthId = month.toLowerCase();
+  const daysInMonth = new Date(Date.UTC(2027, monthIndex + 1, 0)).getUTCDate();
+
+  const link = document.createElement("a");
+  link.href = "#" + monthId;
+  link.textContent = month;
+  navigation.appendChild(link);
+
+  const section = document.createElement("section");
+  section.className = "month-section";
+  section.id = monthId;
+
+  const heading = document.createElement("div");
+  heading.className = "month-heading";
+  heading.innerHTML = `
+    <h2>${month} 2027</h2>
+    <p>${daysInMonth} daily publication slots</p>
+  `;
+
+  const dayList = document.createElement("div");
+  dayList.className = "day-list";
+
+  for (let day = 1; day <= daysInMonth; day++) {
+    const dateKey =
+      "2027-" +
+      String(monthIndex + 1).padStart(2, "0") +
+      "-" +
+      String(day).padStart(2, "0");
+
+    const post = publications[dateKey];
+    const card = document.createElement("article");
+
+    card.className = post ? "day-card published" : "day-card";
+
+    let content = "";
+
+    if (post) {
+      content = `
+        <div class="publication-content">
+          <h4>TOPIC</h4>
+          <p>${escapeHTML(post.topic)}</p>
+
+          <h4>SCRIPTURE</h4>
+          <p>${escapeHTML(post.scripture)}</p>
+
+          ${post.bibleText ? `
+            <h4>BIBLE QUOTATION</h4>
+            <p>${escapeHTML(post.bibleText)}</p>
+          ` : ""}
+
+          <h4>DEVOTIONAL</h4>
+          <p>${escapeHTML(post.devotional)}</p>
+
+          <h4>PRAYER</h4>
+          <p>${escapeHTML(post.prayer)}</p>
+
+          ${post.graphic ? `
+            <img src="${escapeHTML(post.graphic)}"
+                 alt="OCM devotional graphic for ${formatDate(new Date(dateKey + "T00:00:00Z"))}">
+          ` : ""}
+
+          <p><strong>© ${escapeHTML(post.author || "Mathias Echioda")}</strong></p>
+        </div>
+      `;
+    }
+
+    card.innerHTML = `
+      <h3>${formatDate(new Date(dateKey + "T00:00:00Z"))}</h3>
+      <p>Daily Spiritual Warfare Devotional</p>
+      <span class="status">
+        ${post ? "Published" : "Publication coming soon"}
+      </span>
+      ${content}
+    `;
+
+    dayList.appendChild(card);
+  }
+
+  section.appendChild(heading);
+  section.appendChild(dayList);
+  calendar.appendChild(section);
+});
+</script>
 
 </body>
 </html>
